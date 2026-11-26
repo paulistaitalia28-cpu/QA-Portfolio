@@ -24,25 +24,27 @@ Este repositório reúne os principais projetos que desenvolvi durante o **Bootc
 
 ## Cases documentados
 
-###  [Sprint 1 — Regressão Urban Routes](./sprint1-regressao-urban-routes/)
+Cada projeto tem seu próprio repositório, com README, casos de teste (planilha `.xlsx`, `.pdf` e tabelas `.csv` que abrem direto no GitHub) e defeitos encontrados.
 
-Execução de suite de regressão em plataforma web. Casos de teste + relatórios de bug documentados.
+### 🗺️ [Sprint 1 — Testes de Regressão Urban Routes](https://github.com/paulistaitalia28-cpu/qa-testes-regressao-urban-routes)
 
-###  [Sprint 3 — Testes Web Cross-Browser](./sprint3-testes-web-cross-browser/)
+24 casos de teste manuais para o mapa web do Urban Routes (zoom, busca, Relevo/Satélite/Street View); 4 defeitos documentados.
 
-Aplicação de técnicas de particionamento por classes de equivalência. Bugs cross-browser documentados.
+### 🚗 [Sprint 3 — Testes Web Cross-Browser](https://github.com/paulistaitalia28-cpu/qa-testes-web-cross-browser)
 
-###  [Sprint 4 — Testes de API (Order and Go)](./sprint4-teste-api-order-and-go/)
+Checklist de layout e casos de teste da lógica de reserva no fluxo de carsharing, em Chrome (800×600) e Firefox (1920×1080).
 
-Coleção Postman com testes POST/DELETE e validação de contratos.
+### 📦 [Sprint 4 — Testes de API (Order and Go)](https://github.com/paulistaitalia28-cpu/qa-testes-api-order-and-go)
 
-###  [Sprint 8 — Automação Selenium + POM](https://github.com/paulistaitalia28-cpu/QA-Brazil_Python_Automation)
+34 casos de teste no Postman para os endpoints de kits e de cálculo de entrega, com BVA e testes negativos; 22 defeitos encontrados.
 
-Automação Web em Python + Selenium + Pytest, seguindo Page Object Model (separação entre `main.py` e `pages.py`). **Código completo no repositório linkado.**
+### 🤖 [Sprint 8 — Automação Selenium + POM](https://github.com/paulistaitalia28-cpu/QA-Brazil_Python_Automation)
 
-### [Sprint 9 — Projeto Final](./sprint9-projeto-final/)
+Automação Web em Python + Selenium + Pytest, seguindo Page Object Model (separação entre `main.py` e `pages.py`).
 
-Entrega consolidada de testes Web + Mobile + API: 77 casos de teste web (cobertura completa de campos), 26 casos de teste de API (POST/DELETE), cenários criativos (SQL Injection, testes de limite) e bugs documentados no Jira com evidências.
+### 🛴 [Sprint 9 — Projeto Final: Web, Mobile e API](https://github.com/paulistaitalia28-cpu/qa-projeto-final-web-mobile-api)
+
+Testes do Urban Scooter: 77 casos de teste web (classes de equivalência e BVA) em Chrome e Opera, 26 casos de API (POST/DELETE de courier) e bugs documentados no Jira. O teste mobile foi bloqueado por um crash do app, reportado à equipe.
 
 ---
 
